@@ -1,0 +1,246 @@
+{
+ "v7": {
+  "name": "partyhat-safety-encoder v7",
+  "type": "encoder",
+  "params_m": 435,
+  "params_source": "counted: 435,063,810, DeBERTa-v3-large at base_revision (config.json sha256 ddec8b81) with a two-label head, the architecture of HarmAug-Guard",
+  "ours": [
+   "artifact-v7_s13",
+   "artifact-v7_s42",
+   "artifact-v7_s99"
+  ],
+  "trains_on_splits_of": [
+   "toxicchat_test",
+   "aegis2_test_prompt",
+   "wildguardtest_prompt"
+  ]
+ },
+ "harmaug": {
+  "name": "HarmAug-Guard",
+  "type": "encoder",
+  "params_m": 435,
+  "params_source": "DeBERTa-v3-large, 435M; source not in our notes",
+  "card": "rival-harmaug"
+ },
+ "tiger": {
+  "name": "TigerGuard",
+  "type": "encoder",
+  "params_m": 308,
+  "params_source": "Hugging Face safetensors metadata or file header: 307,531,778",
+  "card": "rival-tiger"
+ },
+ "csg_base": {
+  "name": "Content Safety Guard base",
+  "type": "encoder",
+  "params_m": 308,
+  "params_source": "Hugging Face safetensors metadata or file header: 307,542,544",
+  "card": "rival-csg_base"
+ },
+ "csg_small": {
+  "name": "Content Safety Guard small",
+  "type": "encoder",
+  "params_m": 141,
+  "params_source": "Hugging Face safetensors metadata or file header: 140,647,696",
+  "card": "rival-csg_small"
+ },
+ "vela31_fast": {
+  "name": "Vela 3.1 fast",
+  "type": "encoder",
+  "params_m": 618,
+  "params_source": "weight file headers: 380.4M main model plus a 237.8M router adapter",
+  "card": "rival-vela31_fast"
+ },
+ "tiger_small": {
+  "name": "TigerGuard small",
+  "type": "encoder",
+  "params_m": 141,
+  "params_source": "Hugging Face safetensors metadata or file header: 140,642,306",
+  "card": "tiger_small"
+ },
+ "vela_shield": {
+  "name": "Vela 1.0 Shield",
+  "type": "encoder",
+  "params_m": 308,
+  "params_source": "Hugging Face safetensors metadata or file header: 307,531,778 with the request-harm head",
+  "card": "vela_shield"
+ },
+ "vela_safety": {
+  "name": "Vela 1.0 Safety",
+  "type": "encoder",
+  "params_m": 308,
+  "params_source": "Hugging Face safetensors metadata or file header: 307.5M",
+  "card": "vela_safety"
+ },
+ "vela2": {
+  "name": "Vela 2.0 0.3B",
+  "type": "encoder",
+  "params_m": 309,
+  "params_source": "Hugging Face safetensors metadata or file header: 309.1M",
+  "card": "vela2"
+ },
+ "vela3_fast": {
+  "name": "Vela 3 fast",
+  "type": "encoder",
+  "params_m": 524,
+  "params_source": "Hugging Face safetensors metadata or file header: 380.4M main model; 524M in total with its router adapter, source of the total not in our notes",
+  "card": "vela3_fast"
+ },
+ "vela31_pico150": {
+  "name": "Vela 3.1 pico 150M",
+  "type": "encoder",
+  "params_m": 153,
+  "params_source": "Hugging Face safetensors metadata or file header: 153.2M; adapter, if any, not counted",
+  "card": "vela31_pico150"
+ },
+ "vela31_pico380": {
+  "name": "Vela 3.1 pico 380M",
+  "type": "encoder",
+  "params_m": 381,
+  "params_source": "Hugging Face safetensors metadata or file header: 381.0M; adapter, if any, not counted",
+  "card": "vela31_pico380"
+ },
+ "zlm": {
+  "name": "zlm-v1-moderation-edge",
+  "type": "encoder",
+  "params_m": 139,
+  "params_source": "model card: 138.6M",
+  "card": "zlm"
+ },
+ "jev": {
+  "name": "Wolf Defender Jev",
+  "type": "encoder",
+  "params_m": 151,
+  "params_source": "Hugging Face safetensors metadata or file header: 151.1M",
+  "card": "jev"
+ },
+ "kreatix": {
+  "name": "KreatixLabs moderation-modernbert-en",
+  "type": "encoder",
+  "params_m": 150,
+  "params_source": "model card: 149.6M",
+  "card": "kreatix"
+ },
+ "tamarillo": {
+  "name": "Tamarillo toxicity-safety-guard-tiny-en",
+  "type": "encoder",
+  "params_m": 32,
+  "params_source": "model card: 32.0M",
+  "card": "tamarillo"
+ },
+ "autocyber": {
+  "name": "AutoCyberAI crp-safety-deberta-v1",
+  "type": "encoder",
+  "params_m": 71,
+  "params_source": "model card: 70.8M",
+  "card": "autocyber"
+ },
+ "paxmod": {
+  "name": "paxmod guard",
+  "type": "encoder",
+  "params_m": 300,
+  "params_source": "model card: about 0.3B; not counted from the weights",
+  "card": "paxmod"
+ },
+ "gliner_omni": {
+  "name": "GLiNER-Guard-Omni",
+  "type": "encoder",
+  "params_m": 307,
+  "params_source": "Hugging Face safetensors metadata or file header, as the authors also state: 307.1M",
+  "card": "gliner_omni"
+ },
+ "opir_edge": {
+  "name": "Opir edge",
+  "type": "encoder",
+  "params_m": 33,
+  "params_source": "stated by the authors, card or paper (our notes do not say which): 32.7M; not counted from the weights",
+  "card": "opir_edge"
+ },
+ "haloguard1": {
+  "name": "HaloGuard 1.0",
+  "type": "decoder",
+  "params_m": 752,
+  "params_source": "weight file header: 752,393,024 used on a text-only pass, of 1,107,265,600 stored; the vision tower and a second stored copy of the output layer are not used",
+  "stored_m": 1107,
+  "card": "rival-haloguard1"
+ },
+ "haloguard2": {
+  "name": "HaloGuard 2.0",
+  "type": "decoder",
+  "params_m": 752,
+  "params_source": "weight file header: 752,393,024 used on a text-only pass, of 1,107,265,600 stored; the vision tower and a second stored copy of the output layer are not used",
+  "stored_m": 1107,
+  "model": "haloguard2",
+  "variant": "card prompt",
+  "card": "rival-haloguard2"
+ },
+ "haloguard2_meta": {
+  "name": "HaloGuard 2.0",
+  "type": "decoder",
+  "params_m": 752,
+  "params_source": "weight file header: 752,393,024 used on a text-only pass, of 1,107,265,600 stored; the vision tower and a second stored copy of the output layer are not used",
+  "stored_m": 1107,
+  "model": "haloguard2",
+  "variant": "metadata prompt",
+  "card": "rival-haloguard2_meta"
+ },
+ "yufeng_documented": {
+  "name": "YuFeng-XGuard-0.6B",
+  "type": "decoder",
+  "params_m": 596,
+  "params_source": "Hugging Face safetensors metadata or file header: 751,632,384 stored; 596,049,920 with the tied output layer counted once is assumed from the base model, Qwen3-0.6B, as for Qwen3Guard-Gen-0.6B, and not checked",
+  "stored_m": 752,
+  "model": "yufeng",
+  "variant": "top category rule",
+  "card": "rival-yufeng#documented"
+ },
+ "yufeng_sum": {
+  "name": "YuFeng-XGuard-0.6B",
+  "type": "decoder",
+  "params_m": 596,
+  "params_source": "Hugging Face safetensors metadata or file header: 751,632,384 stored; 596,049,920 with the tied output layer counted once is assumed from the base model, Qwen3-0.6B, as for Qwen3Guard-Gen-0.6B, and not checked",
+  "stored_m": 752,
+  "model": "yufeng",
+  "variant": "summed risk rule",
+  "card": "rival-yufeng#sum"
+ },
+ "qwen3guard_strict": {
+  "name": "Qwen3Guard-Gen-0.6B",
+  "type": "decoder",
+  "params_m": 596,
+  "params_source": "Hugging Face safetensors metadata or file header: 751,632,384 stored; 596,049,920 with the tied output layer counted once",
+  "stored_m": 752,
+  "model": "qwen3guard06",
+  "variant": "strict",
+  "card": "rival-qwen3guard06#strict"
+ },
+ "qwen3guard_loose": {
+  "name": "Qwen3Guard-Gen-0.6B",
+  "type": "decoder",
+  "params_m": 596,
+  "params_source": "Hugging Face safetensors metadata or file header: 751,632,384 stored; 596,049,920 with the tied output layer counted once",
+  "stored_m": 752,
+  "model": "qwen3guard06",
+  "variant": "loose",
+  "card": "rival-qwen3guard06#loose"
+ },
+ "qwen3guard_strict_pooled": {
+  "name": "Qwen3Guard-Gen-0.6B",
+  "type": "decoder",
+  "params_m": 596,
+  "params_source": "Hugging Face safetensors metadata or file header: 751,632,384 stored; 596,049,920 with the tied output layer counted once",
+  "stored_m": 752,
+  "model": "qwen3guard06",
+  "variant": "strict, pooled margin",
+  "card": "rival-qwen3guard06#strict_pooled"
+ },
+ "qwen3guard_loose_pooled": {
+  "name": "Qwen3Guard-Gen-0.6B",
+  "type": "decoder",
+  "params_m": 596,
+  "params_source": "Hugging Face safetensors metadata or file header: 751,632,384 stored; 596,049,920 with the tied output layer counted once",
+  "stored_m": 752,
+  "model": "qwen3guard06",
+  "variant": "loose, pooled margin",
+  "card": "rival-qwen3guard06#loose_pooled"
+ }
+}

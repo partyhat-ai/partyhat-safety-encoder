@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+CLAUDE.md
+.claude/
+# made by src/attach_labels.py and a local re-run of src/evaluate.py
+labelled_scorecards/
+recomputed/

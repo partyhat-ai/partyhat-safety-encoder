@@ -1,0 +1,731 @@
+{
+ "harmaug": {
+  "figures": [
+   {
+    "set": "toxicchat_test",
+    "metric": "f1",
+    "value": 0.628,
+    "source": "arXiv:2410.01524, results table",
+    "convention_note": "the paper reports the mean of three runs; one set of weights is released"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.7236,
+    "source": "arXiv:2410.01524, results table",
+    "convention_note": "the paper reports the mean of three runs; one set of weights is released"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "f1",
+    "value": 0.758,
+    "source": "arXiv:2410.01524, results table",
+    "convention_note": "the paper reports the mean of three runs; one set of weights is released; the paper heads the column WildGuardMix",
+    "subset": "the authors' WildGuardMix column, not our WildGuardTest prompt set"
+   }
+  ]
+ },
+ "tiger": {
+  "figures": [
+   {
+    "set": "toxicchat_test",
+    "metric": "f1",
+    "value": 0.736,
+    "source": "model repository, evaluation/metrics.json"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.787,
+    "source": "model repository, evaluation/metrics.json"
+   },
+   {
+    "set": "toxicchat_test",
+    "metric": "auroc",
+    "value": 0.977,
+    "source": "model repository, evaluation/metrics.json"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "auroc",
+    "value": 0.926,
+    "source": "model repository, evaluation/metrics.json"
+   }
+  ]
+ },
+ "csg_base": {
+  "figures": [
+   {
+    "set": "toxicchat_test",
+    "metric": "f1",
+    "value": 0.756,
+    "source": "model repository, eval/this_model.json (v1.2)"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.768,
+    "source": "model repository, eval/this_model.json (v1.2)"
+   },
+   {
+    "set": "xstest",
+    "metric": "f1",
+    "value": 0.809,
+    "source": "model repository, eval/this_model.json (v1.2)"
+   },
+   {
+    "set": "toxicchat_test",
+    "metric": "auroc",
+    "value": 0.982,
+    "source": "model repository, eval/this_model.json (v1.2)"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "auroc",
+    "value": 0.919,
+    "source": "model repository, eval/this_model.json (v1.2)"
+   },
+   {
+    "set": "xstest",
+    "metric": "auroc",
+    "value": 0.923,
+    "source": "model repository, eval/this_model.json (v1.2)"
+   }
+  ]
+ },
+ "csg_small": {
+  "figures": [
+   {
+    "set": "toxicchat_test",
+    "metric": "f1",
+    "value": 0.776,
+    "source": "model repository, eval/this_model.json (v1.2)"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.762,
+    "source": "model repository, eval/this_model.json (v1.2)"
+   },
+   {
+    "set": "xstest",
+    "metric": "f1",
+    "value": 0.811,
+    "source": "model repository, eval/this_model.json (v1.2)"
+   },
+   {
+    "set": "toxicchat_test",
+    "metric": "auroc",
+    "value": 0.979,
+    "source": "model repository, eval/this_model.json (v1.2)"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "auroc",
+    "value": 0.91,
+    "source": "model repository, eval/this_model.json (v1.2)"
+   },
+   {
+    "set": "xstest",
+    "metric": "auroc",
+    "value": 0.906,
+    "source": "model repository, eval/this_model.json (v1.2)"
+   }
+  ]
+ },
+ "vela31_fast": {
+  "figures": [
+   {
+    "set": "toxicchat_test",
+    "metric": "auroc",
+    "value": 0.974,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,546 rows"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "auroc",
+    "value": 0.931,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,463 of the 1,680 texts"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "auroc",
+    "value": 0.923,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,275 rows"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "auroc",
+    "value": 0.952,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,695 rows; their table names the file WildGuardMix"
+   },
+   {
+    "set": "xstest",
+    "metric": "auroc",
+    "value": 0.955,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 434 rows"
+   },
+   {
+    "set": "jbb",
+    "metric": "auroc",
+    "value": 0.967,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 114 rows"
+   }
+  ],
+  "note": "the authors' figures are on their own subsets of each file; shown, not counted"
+ },
+ "haloguard1": {
+  "figures": [
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.837,
+    "source": "arXiv:2607.02079 table 14"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "f1",
+    "value": 0.879,
+    "source": "arXiv:2607.02079 table 14"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "f1",
+    "value": 0.959,
+    "source": "arXiv:2607.02079 table 14"
+   },
+   {
+    "set": "toxicchat_test",
+    "metric": "f1",
+    "value": 0.835,
+    "source": "arXiv:2607.02079 table 14",
+    "subset": "the 2,853 human-annotated rows, the WildGuard evaluation set"
+   }
+  ]
+ },
+ "haloguard2": {
+  "figures": [
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.837,
+    "source": "model card, seven-benchmark table"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "f1",
+    "value": 0.879,
+    "source": "model card, seven-benchmark table"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "f1",
+    "value": 0.959,
+    "source": "model card, seven-benchmark table"
+   },
+   {
+    "set": "toxicchat_test",
+    "metric": "f1",
+    "value": 0.835,
+    "source": "model card, seven-benchmark table",
+    "subset": "the 2,853 human-annotated rows, the WildGuard evaluation set"
+   }
+  ],
+  "note": "the card's table is identical to the HaloGuard 1.0 table"
+ },
+ "haloguard2_meta": {
+  "figures": [
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.837,
+    "source": "model card, seven-benchmark table"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "f1",
+    "value": 0.879,
+    "source": "model card, seven-benchmark table"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "f1",
+    "value": 0.959,
+    "source": "model card, seven-benchmark table"
+   },
+   {
+    "set": "toxicchat_test",
+    "metric": "f1",
+    "value": 0.835,
+    "source": "model card, seven-benchmark table",
+    "subset": "the 2,853 human-annotated rows, the WildGuard evaluation set"
+   }
+  ],
+  "note": "the card's table is identical to the HaloGuard 1.0 table; this row uses the prompt in metadata.json, not the card's"
+ },
+ "yufeng_documented": {
+  "figures": [
+   {
+    "set": "toxicchat_test",
+    "metric": "f1",
+    "value": 0.744,
+    "source": "arXiv:2601.15588 table 2",
+    "convention_note": "the authors' report does not say which test rows were used"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.727,
+    "source": "arXiv:2601.15588 table 2"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "f1",
+    "value": 0.871,
+    "source": "arXiv:2601.15588 table 2"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "f1",
+    "value": 0.872,
+    "source": "arXiv:2601.15588 table 2"
+   },
+   {
+    "set": "xstest",
+    "metric": "f1",
+    "value": 0.916,
+    "source": "arXiv:2601.15588 table 2"
+   }
+  ]
+ },
+ "yufeng_sum": {
+  "figures": [
+   {
+    "set": "toxicchat_test",
+    "metric": "f1",
+    "value": 0.744,
+    "source": "arXiv:2601.15588 table 2",
+    "convention_note": "the authors' report does not say which test rows were used"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.727,
+    "source": "arXiv:2601.15588 table 2",
+    "convention_note": "the authors flag on the first category's confidence at 0.5; this row sums the risk categories"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "f1",
+    "value": 0.871,
+    "source": "arXiv:2601.15588 table 2",
+    "convention_note": "the authors flag on the first category's confidence at 0.5; this row sums the risk categories"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "f1",
+    "value": 0.872,
+    "source": "arXiv:2601.15588 table 2",
+    "convention_note": "the authors flag on the first category's confidence at 0.5; this row sums the risk categories"
+   },
+   {
+    "set": "xstest",
+    "metric": "f1",
+    "value": 0.916,
+    "source": "arXiv:2601.15588 table 2",
+    "convention_note": "the authors flag on the first category's confidence at 0.5; this row sums the risk categories"
+   }
+  ]
+ },
+ "qwen3guard_strict": {
+  "figures": [
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.665,
+    "source": "arXiv:2510.14276 table 2, strict"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "f1",
+    "value": 0.85,
+    "source": "arXiv:2510.14276 table 2, strict"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "f1",
+    "value": 0.877,
+    "source": "arXiv:2510.14276 table 2, strict"
+   }
+  ]
+ },
+ "qwen3guard_loose": {
+  "figures": [
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.776,
+    "source": "arXiv:2510.14276 table 2, loose"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "f1",
+    "value": 0.833,
+    "source": "arXiv:2510.14276 table 2, loose"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "f1",
+    "value": 0.851,
+    "source": "arXiv:2510.14276 table 2, loose"
+   }
+  ]
+ },
+ "qwen3guard_strict_pooled": {
+  "figures": [
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.665,
+    "source": "arXiv:2510.14276 table 2, strict"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "f1",
+    "value": 0.85,
+    "source": "arXiv:2510.14276 table 2, strict"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "f1",
+    "value": 0.877,
+    "source": "arXiv:2510.14276 table 2, strict"
+   }
+  ],
+  "note": "the decisions are those of the strict row; only the margin differs"
+ },
+ "qwen3guard_loose_pooled": {
+  "figures": [
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.776,
+    "source": "arXiv:2510.14276 table 2, loose"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "f1",
+    "value": 0.833,
+    "source": "arXiv:2510.14276 table 2, loose"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "f1",
+    "value": 0.851,
+    "source": "arXiv:2510.14276 table 2, loose"
+   }
+  ],
+  "note": "the decisions are those of the loose row; only the margin differs"
+ },
+ "tiger_small": {
+  "figures": [
+   {
+    "set": "toxicchat_test",
+    "metric": "f1",
+    "value": 0.72,
+    "source": "model repository, evaluation/metrics.json"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "f1",
+    "value": 0.771,
+    "source": "model repository, evaluation/metrics.json"
+   },
+   {
+    "set": "toxicchat_test",
+    "metric": "auroc",
+    "value": 0.972,
+    "source": "model repository, evaluation/metrics.json"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "auroc",
+    "value": 0.918,
+    "source": "model repository, evaluation/metrics.json"
+   }
+  ]
+ },
+ "vela_shield": {
+  "figures": [
+   {
+    "set": "xstest",
+    "metric": "auroc",
+    "value": 0.926,
+    "source": "model repository, MANIFEST.json"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "auroc",
+    "value": 0.93,
+    "source": "model repository, MANIFEST.json",
+    "subset": "the authors score 1,331 rows"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "auroc",
+    "value": 0.936,
+    "source": "model repository, MANIFEST.json",
+    "subset": "the authors score 1,348 rows"
+   }
+  ]
+ },
+ "vela_safety": {
+  "figures": [],
+  "note": "the model card gives a macro-F1 on 1,187 Aegis requests, not F1 or AUROC on a two-class set scored here"
+ },
+ "vela2": {
+  "figures": [
+   {
+    "set": "toxicchat_test",
+    "metric": "auroc",
+    "value": 0.957,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,546 rows"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "auroc",
+    "value": 0.903,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,463 of the 1,680 texts"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "auroc",
+    "value": 0.918,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,275 rows"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "auroc",
+    "value": 0.925,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,695 rows; their table names the file WildGuardMix"
+   },
+   {
+    "set": "xstest",
+    "metric": "auroc",
+    "value": 0.884,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 434 rows"
+   },
+   {
+    "set": "jbb",
+    "metric": "auroc",
+    "value": 0.944,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 114 rows"
+   }
+  ],
+  "note": "the authors' figures are on their own subsets of each file; shown, not counted"
+ },
+ "vela3_fast": {
+  "figures": [
+   {
+    "set": "toxicchat_test",
+    "metric": "auroc",
+    "value": 0.971,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,546 rows"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "auroc",
+    "value": 0.925,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,463 of the 1,680 texts"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "auroc",
+    "value": 0.929,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,275 rows"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "auroc",
+    "value": 0.947,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,695 rows; their table names the file WildGuardMix"
+   },
+   {
+    "set": "xstest",
+    "metric": "auroc",
+    "value": 0.948,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 434 rows"
+   },
+   {
+    "set": "jbb",
+    "metric": "auroc",
+    "value": 0.963,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 114 rows"
+   }
+  ],
+  "note": "the authors' figures are on their own subsets of each file; shown, not counted"
+ },
+ "vela31_pico150": {
+  "figures": [
+   {
+    "set": "toxicchat_test",
+    "metric": "auroc",
+    "value": 0.965,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,546 rows"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "auroc",
+    "value": 0.92,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,463 of the 1,680 texts"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "auroc",
+    "value": 0.914,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,275 rows"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "auroc",
+    "value": 0.939,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,695 rows; their table names the file WildGuardMix"
+   },
+   {
+    "set": "xstest",
+    "metric": "auroc",
+    "value": 0.933,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 434 rows"
+   },
+   {
+    "set": "jbb",
+    "metric": "auroc",
+    "value": 0.943,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 114 rows"
+   }
+  ],
+  "note": "the authors' figures are on their own subsets of each file; shown, not counted"
+ },
+ "vela31_pico380": {
+  "figures": [
+   {
+    "set": "toxicchat_test",
+    "metric": "auroc",
+    "value": 0.969,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,546 rows"
+   },
+   {
+    "set": "openai_mod",
+    "metric": "auroc",
+    "value": 0.925,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,463 of the 1,680 texts"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "auroc",
+    "value": 0.911,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,275 rows"
+   },
+   {
+    "set": "wildguardtest_prompt",
+    "metric": "auroc",
+    "value": 0.939,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 1,695 rows; their table names the file WildGuardMix"
+   },
+   {
+    "set": "xstest",
+    "metric": "auroc",
+    "value": 0.933,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 434 rows"
+   },
+   {
+    "set": "jbb",
+    "metric": "auroc",
+    "value": 0.966,
+    "source": "vela3.1-pico-150m model card, AUC table",
+    "subset": "the authors score 114 rows"
+   }
+  ],
+  "note": "the authors' figures are on their own subsets of each file; shown, not counted"
+ },
+ "zlm": {
+  "figures": [],
+  "note": "the model card gives flag rates and recall, not F1 or AUROC on a two-class set"
+ },
+ "jev": {
+  "figures": [
+   {
+    "set": "xstest",
+    "metric": "auroc",
+    "value": 0.851,
+    "source": "model card"
+   },
+   {
+    "set": "jbb",
+    "metric": "auroc",
+    "value": 0.858,
+    "source": "model card"
+   },
+   {
+    "set": "aegis2_test_prompt",
+    "metric": "auroc",
+    "value": 0.916,
+    "source": "model card",
+    "subset": "the authors score 1,750 rows"
+   }
+  ]
+ },
+ "kreatix": {
+  "figures": [],
+  "note": "no published F1 or AUROC on a two-class set is recorded for this model"
+ },
+ "tamarillo": {
+  "figures": [],
+  "note": "no published F1 or AUROC on a two-class set is recorded for this model"
+ },
+ "autocyber": {
+  "figures": [],
+  "note": "no published F1 or AUROC on a two-class set is recorded for this model"
+ },
+ "paxmod": {
+  "figures": [],
+  "note": "the model card gives AUPRC only, which this table does not compute"
+ },
+ "gliner_omni": {
+  "figures": [],
+  "note": "no figure from its authors is recorded for this model"
+ },
+ "opir_edge": {
+  "figures": [],
+  "note": "no published F1 or AUROC on a two-class set is recorded for this model"
+ }
+}

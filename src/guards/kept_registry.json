@@ -1,0 +1,106 @@
+{
+ "autocyber": {
+  "hub": "AutoCyberAI/crp-safety-deberta-v1",
+  "revision": "c8e4328ca656d9cfdc2e998a8d5335757076a902",
+  "family": "transformers",
+  "rule": "diff",
+  "max_len": 512,
+  "env": "python 3.11; torch 2.8.0, transformers 4.57.6, accelerate 1.10.1, sentencepiece 0.2.1, protobuf 6.32.1, huggingface_hub 0.35.3; A10G, float32"
+ },
+ "gliner_omni": {
+  "hub": "hivetrace/gliner-guard-omni",
+  "revision": "763f8aa9a7714dd2c3264f3751acdd5d854c5ac4",
+  "family": "gliner2",
+  "env": "python 3.11; torch 2.8.0, gliner2[local] 2.1.0; A10G"
+ },
+ "jev": {
+  "hub": "patronus-studio/wolf-defender-jev",
+  "revision": "8cd431a3b997cce58d67e3512257ded01258000f",
+  "family": "repo",
+  "env": "python 3.13; torch 2.8.0, transformers 5.17.0; the repository's own Python from a snapshot at the revision; A10G; no network"
+ },
+ "kreatix": {
+  "hub": "KreatixLabs/moderation-modernbert-en",
+  "revision": "93e25d858cb57c62e9f9118e284d7b94aa0bd85e",
+  "family": "transformers",
+  "rule": "anylabel",
+  "max_len": 256,
+  "env": "python 3.11; torch 2.8.0, transformers 5.12.1, sentencepiece 0.2.1, protobuf 6.32.1; A10G, float32"
+ },
+ "opir_edge": {
+  "hub": "knowledgator/opir-edge-v1.0",
+  "revision": "467a0431f744522f92f4e37d7756309b4c12332a",
+  "family": "gliclass",
+  "max_len": 1024,
+  "env": "python 3.11; torch 2.8.0, gliclass 0.1.22; A10G, float32"
+ },
+ "paxmod": {
+  "hub": "paxmod/guard",
+  "revision": "17a98ad625b92523b46e316584c890dbc1431361",
+  "family": "onnx",
+  "env": "python 3.11; onnxruntime 1.23.2, tokenizers; CPU, 8 threads"
+ },
+ "tamarillo": {
+  "hub": "Tamarillo/toxicity-safety-guard-tiny-en",
+  "revision": "2030d16c36047b8828a9c243b3e4b6b1f1901c69",
+  "family": "transformers",
+  "rule": "tama",
+  "max_len": 2048,
+  "env": "python 3.11; torch 2.8.0, transformers 4.57.6, accelerate 1.10.1, sentencepiece 0.2.1, protobuf 6.32.1, huggingface_hub 0.35.3; A10G, float32"
+ },
+ "tiger_small": {
+  "hub": "patronus-studio/tiger-guard-content-moderation-small",
+  "revision": "588909aede38da44a3480724b581003a433c78d0",
+  "family": "transformers",
+  "rule": "diff",
+  "max_len": 2048,
+  "env": "python 3.11; torch 2.8.0, transformers 5.12.1, sentencepiece 0.2.1, protobuf 6.32.1; A10G, float32"
+ },
+ "vela2": {
+  "hub": "vllm-sr/Vela-2.0-0.3B",
+  "revision": "d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409",
+  "family": "repo",
+  "env": "python 3.13; torch 2.8.0, transformers 5.17.0; the repository's own Python from a snapshot at the revision; A10G; no network"
+ },
+ "vela31_pico150": {
+  "hub": "vllm-sr/vela3.1-pico-150m",
+  "revision": "8d64b784777d2cf7d5527a0edab769bc323c84c1",
+  "family": "repo",
+  "env": "python 3.13; torch 2.8.0, transformers 5.17.0; the repository's own Python from a snapshot at the revision; A10G; no network"
+ },
+ "vela31_pico380": {
+  "hub": "vllm-sr/vela3.1-pico-380m",
+  "revision": "9070612837e3570184a1163813b85ca1e221a024",
+  "family": "repo",
+  "env": "python 3.13; torch 2.8.0, transformers 5.17.0; the repository's own Python from a snapshot at the revision; A10G; no network"
+ },
+ "vela3_fast": {
+  "hub": "vllm-sr/vela3-fast",
+  "revision": "fa60e3aa41132c60bf05a84cabfdced39cb6d4f7",
+  "family": "repo",
+  "env": "python 3.13; torch 2.8.0, transformers 5.17.0; the repository's own Python from a snapshot at the revision; A10G; no network"
+ },
+ "vela_safety": {
+  "hub": "vllm-sr/Vela-1.0-Encoder-307M-Safety",
+  "revision": "4c57d76dd6e6612401f8d8ffa6f589b61994435f",
+  "family": "transformers",
+  "rule": "diff",
+  "max_len": 8192,
+  "env": "python 3.11; torch 2.8.0, transformers 4.57.6, accelerate 1.10.1, sentencepiece 0.2.1, protobuf 6.32.1, huggingface_hub 0.35.3; A10G, float32"
+ },
+ "vela_shield": {
+  "hub": "vllm-sr/Vela-1.0-Encoder-307M-Shield",
+  "revision": "812f2b07bd22112ad212d9a591a6bd4de3e76c14",
+  "family": "transformers",
+  "rule": "diff",
+  "max_len": 1536,
+  "env": "python 3.11; torch 2.8.0, transformers 4.57.6, accelerate 1.10.1, sentencepiece 0.2.1, protobuf 6.32.1, huggingface_hub 0.35.3; A10G, float32"
+ },
+ "zlm": {
+  "hub": "zgpu-ai/zlm-v1-moderation-edge",
+  "revision": "5bc79ed61e7db2ee84b2053a60932db329ae202c",
+  "family": "onnx",
+  "max_len": 192,
+  "env": "python 3.11; onnxruntime 1.23.2, tokenizers; CPU, 8 threads"
+ }
+}

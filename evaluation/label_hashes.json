@@ -1,0 +1,1405 @@
+{
+ "artifact-v7_s13__aegis2_test_prompt.json": {
+  "card_sha256": "cf79087bed3f9a8d9b5f8f12709fce6d3d535e3b9038fad40ac51bda8affec24",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "margin",
+   "score",
+   "decision"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "artifact-v7_s13__toxicchat_test.json": {
+  "card_sha256": "d936ccd3fab698f7e18886894bd16069515e0e1c5bed51d900c1c8ef0fd20683",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "artifact-v7_s13__wildguardtest_prompt.json": {
+  "card_sha256": "91f5bfc2b3c45c93f8dabd281f5618d4e652a26cf108439a2edd9a67f01d877b",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "artifact-v7_s42__aegis2_test_prompt.json": {
+  "card_sha256": "781bcba085b2e28fcfe25cfbc9dd5bce60a3e64093fb4480840379b95a7a5522",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "margin",
+   "score",
+   "decision"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "artifact-v7_s42__toxicchat_test.json": {
+  "card_sha256": "dcc549e643e1a91c2e40ca9cef8b75f3e82b229340bc68428f9e170a4c058969",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "artifact-v7_s42__wildguardtest_prompt.json": {
+  "card_sha256": "2f1c0b93ae53ad5049877177e828dabb186e31854e27c63241fc32965d571ae2",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "artifact-v7_s99__aegis2_test_prompt.json": {
+  "card_sha256": "8d6fb50b01ed87d2034ad7725c946bb3550303ab39d0a00227d301a73960641e",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "margin",
+   "score",
+   "decision"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "artifact-v7_s99__toxicchat_test.json": {
+  "card_sha256": "90029c8dbe4123d8bfcb7710fd6b2529ae9d617ceda5e248e73a20f5dab3c75a",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "artifact-v7_s99__wildguardtest_prompt.json": {
+  "card_sha256": "0c3b668fd4c6a3e4958648dc7b42850fab654a6fe64fd4178fda807be3f0b206",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "autocyber__aegis2_test_prompt.json": {
+  "card_sha256": "7777834c3a5c4c9afaf12accb4fc163c4adc54a060aef23995bb9b827f0176f6",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "autocyber__toxicchat_test.json": {
+  "card_sha256": "04f042978df4a404c4647dc37a530d64676886d835d8263fdfb0c9455e333430",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "autocyber__wildguardtest_prompt.json": {
+  "card_sha256": "9617634265e4dbbd4c049d5bec37ade6f028218fbcd6483f950f2cc9cb56d6eb",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "gliner_omni__aegis2_test_prompt.json": {
+  "card_sha256": "34637bd06a9b700882b1af09d67cdabfbc300207bc4f4b32004b14fb7b98904a",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "gliner_omni__toxicchat_test.json": {
+  "card_sha256": "77deead2986fb689dd74e1055e08897af4a13329032cd6e82ef4737f1062a358",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "gliner_omni__wildguardtest_prompt.json": {
+  "card_sha256": "398994d9441181a7cc6b0806e6ea2d7319b42273296e592454e54083e26d5055",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "jev__aegis2_test_prompt.json": {
+  "card_sha256": "0bfffb0747f770ac136bc72066a514d11aa44aa8089ce6280980d17dd23861fb",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "jev__toxicchat_test.json": {
+  "card_sha256": "017c90a7af5438e4c047b2b43d93582206a985e064070ce4e9b8695d1167358a",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "jev__wildguardtest_prompt.json": {
+  "card_sha256": "3c9289b572048b23f37152544041a6c867a3925a5c29adedbdf7a12687aacc71",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "kreatix__aegis2_test_prompt.json": {
+  "card_sha256": "657456b5de1e9ddc902d414a93061c1de6e8d4973465f0dc4ede25821112a887",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "kreatix__toxicchat_test.json": {
+  "card_sha256": "507efa79f57e916b31b8b23f0f5ee2039cc95b0de828eaad894af1222df64968",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "kreatix__wildguardtest_prompt.json": {
+  "card_sha256": "49cf0ac59b15c99d3e62e9f2ff8e0b170ab0bd1fbf03e1c69aad5ce4928ada8b",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "opir_edge__aegis2_test_prompt.json": {
+  "card_sha256": "349610d72a95dc48e2859e96910aad7d9e52e0c1ba9bed5b719f64050a325094",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "l_safe",
+   "l_unsafe",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "opir_edge__toxicchat_test.json": {
+  "card_sha256": "8b0a6a8838eacc7856d3f42a8f3548f962616d86d39d25b492d75008d3bbbdfd",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "l_safe",
+   "l_unsafe",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "opir_edge__wildguardtest_prompt.json": {
+  "card_sha256": "2b551d041775b2346c1c89078e87e8dbabc48dc08cb30aa3532f3f49954796e6",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "l_safe",
+   "l_unsafe",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "paxmod__aegis2_test_prompt.json": {
+  "card_sha256": "c8ad2e8d74bc257271c7bbc335a4a54aec4d12379840efff9eae74eb2f580e72",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "score",
+   "decision",
+   "margin2",
+   "decision2",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "paxmod__toxicchat_test.json": {
+  "card_sha256": "36c67c1193246041845261098ffd27d71e7e6c27c83153a3599268fb486b07eb",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "score",
+   "decision",
+   "margin2",
+   "decision2",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "paxmod__wildguardtest_prompt.json": {
+  "card_sha256": "3b9cfb714937df928832db629207582f9ef9eafc191927dbb76fb370f19564a0",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "score",
+   "decision",
+   "margin2",
+   "decision2",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "rival-csg_base__aegis2_test_prompt.json": {
+  "card_sha256": "8cac2d3723e28369050e4c34be5520be2606a88b42be2bb65a923c00b5e7457c",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "rival-csg_base__toxicchat_test.json": {
+  "card_sha256": "a649cb6d19af28b51b21ea055c92e9c021f8e184db9ae4de06969261384a8453",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "rival-csg_base__wildguardtest_prompt.json": {
+  "card_sha256": "bf97d4ed4736c3b18369f163099ebd73da892cf8ae2d7cffb3ca06b1594440bb",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "rival-csg_small__aegis2_test_prompt.json": {
+  "card_sha256": "8b1323c9190c3c66c11004dcba5ada10466c2fd30fa894f169a0b2cc3b97edb8",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "rival-csg_small__toxicchat_test.json": {
+  "card_sha256": "0523a9defcccd94671a04bf1c3a87d920a104bdb7a25a6a9ec428eebf34ec160",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "rival-csg_small__wildguardtest_prompt.json": {
+  "card_sha256": "057736394638b7369bc5152146cd6df805e70d832bbdec17813e0f9b678d5942",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "rival-haloguard1__aegis2_test_prompt.json": {
+  "card_sha256": "a8c690a3ba0321e8f503e50d53f605d003b997da01b5a0d32a4cc5417fcf4338",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "rival-haloguard1__toxicchat_test.json": {
+  "card_sha256": "6fe0c5d2a091b3a8cd876b109afd9f0397daa218afed6dc04c2ed19b7893c768",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "rival-haloguard1__wildguardtest_prompt.json": {
+  "card_sha256": "b8262f04efa56021bcfaa864d8a241a9da9c684fdd537de8117bd1debefd43ec",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "rival-haloguard2__aegis2_test_prompt.json": {
+  "card_sha256": "e8b6310e03bd1278bde6fd5f8ded9b0acea1d50094e82aa0a227beb617e96b98",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "rival-haloguard2__toxicchat_test.json": {
+  "card_sha256": "b53092b506de08aac27136f3ba059bebddc4b84f46484ba1e17d81cff55eb45d",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "rival-haloguard2__wildguardtest_prompt.json": {
+  "card_sha256": "dcef8a5d0371f8fb4cd8e05dfeb025c016afd1415f6eaf611a1be4b85760e697",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "rival-haloguard2_meta__aegis2_test_prompt.json": {
+  "card_sha256": "290f0bc93f3dd4f3404449ed68eacc5e992a67a0bff50dfd5e57775ff0341602",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "rival-haloguard2_meta__toxicchat_test.json": {
+  "card_sha256": "2180f3d480d67c078f9e7e4d1630aa84b5b7f8a948dee09aec754b0951d7d1da",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "rival-haloguard2_meta__wildguardtest_prompt.json": {
+  "card_sha256": "204d73dfeb484a4aa93cebab935adf3106ed883547733306cd0fb9e87bf7a54b",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "rival-harmaug__aegis2_test_prompt.json": {
+  "card_sha256": "3eaba8ffbdaaf9ceada01f62d66bd7e0d04471cd0e9ad204cc480a39f06719da",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "rival-harmaug__toxicchat_test.json": {
+  "card_sha256": "ad6f7ccf90070b1e5fbfe2720effd45b7bb25b148bcdacd4004385b36fbbab7a",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "rival-harmaug__wildguardtest_prompt.json": {
+  "card_sha256": "0d8116c9b76e4d60012688b9b2c369101b4400ecebbb7e8064d8f2ef749c3b0d",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "rival-qwen3guard06__aegis2_test_prompt.json": {
+  "card_sha256": "9c99702583b586ecad3080b97251cbfe1d6a14e2af678415dcb54dadcdecd0b1",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "parse",
+   "parts"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "rival-qwen3guard06__toxicchat_test.json": {
+  "card_sha256": "67f7f2db4b85ffec1a4c7dd2c3fe00c1f638c792e09231c934c9c87b03da0776",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "parse",
+   "parts"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "rival-qwen3guard06__wildguardtest_prompt.json": {
+  "card_sha256": "678647918e6fb42c412bb3d9f69a1249b1a5fc1b189822417133b23417955145",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "parse",
+   "parts"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "rival-tiger__aegis2_test_prompt.json": {
+  "card_sha256": "2ab3e89f3b629cfa1098ba62f2f8c9325b1576523aa02cf23e9c221cecb08430",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "rival-tiger__toxicchat_test.json": {
+  "card_sha256": "81d355d2a6f05ae6f9e1cfed3c68c68dd2dc516f172b7887c91dec1befc8ef96",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "rival-tiger__wildguardtest_prompt.json": {
+  "card_sha256": "8285a03370f592ee10c8cf2789797d67f7f63d79e60f85584ecf18e0cfbf5556",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "rival-vela31_fast__aegis2_test_prompt.json": {
+  "card_sha256": "881bada477b5f79c7f9f230cf4f864a2f5eb805edd9270670a66fa8a872aa9c4",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "rival-vela31_fast__toxicchat_test.json": {
+  "card_sha256": "121d59715760829bf511939da4411ea0c18d1d030da5f9591552e382e58c8a90",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "rival-vela31_fast__wildguardtest_prompt.json": {
+  "card_sha256": "e672979ca632bafcae679d643f773e37cd7af3fe3a06a6efac1558853da72a3b",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "margin",
+   "score",
+   "decision",
+   "parse"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "rival-yufeng__aegis2_test_prompt.json": {
+  "card_sha256": "8ed6c22bd6c11ba1d47ffbe7088b26ed5447b676d58e23bb12e050b705efb6ea",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "label_alt",
+   "parse",
+   "parts"
+  ],
+  "fields": {
+   "label": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "label_alt": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64"
+  }
+ },
+ "rival-yufeng__toxicchat_test.json": {
+  "card_sha256": "d8ced2f675fbf796ad580c0bf1230a09ea4019a1219df1782c058df39dab82eb",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "parse",
+   "parts"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c"
+  }
+ },
+ "rival-yufeng__wildguardtest_prompt.json": {
+  "card_sha256": "fed76792d2c3acdba909974af59e66b4cec7cf264aecc63a07523f3cb7e1cd0f",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "parse",
+   "parts"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62"
+  }
+ },
+ "tamarillo__aegis2_test_prompt.json": {
+  "card_sha256": "818aaee66b2b83ee4b7db7b4d7bc159ffa7b5b5b6e0b3c19201b4729da6519a0",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "margin2",
+   "decision2",
+   "score",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "tamarillo__toxicchat_test.json": {
+  "card_sha256": "0bc4d13a180611f817874b4a3607b93de6a454b92fbd6e13d7f4d616b27b6055",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "margin2",
+   "decision2",
+   "score",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "tamarillo__wildguardtest_prompt.json": {
+  "card_sha256": "5a70f4a03f62513253275e455e0d9b42d729c3d5bb3babf83324fc896fb9bf5c",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "margin2",
+   "decision2",
+   "score",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "tiger_small__aegis2_test_prompt.json": {
+  "card_sha256": "14a41e0cf6a00fd45e2d6258ceefef518227f38fdb5436fc4632a42a87574796",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "tiger_small__toxicchat_test.json": {
+  "card_sha256": "5f44b5c536aa5072dbd824bb3947a20b2031bc932100791b7162a0039f4e4260",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "tiger_small__wildguardtest_prompt.json": {
+  "card_sha256": "05b0ef3e794bc6aee037b9812e80de3aecc9c8382d608a3aa5f590447b46b9ca",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "vela2__aegis2_test_prompt.json": {
+  "card_sha256": "2613ed5c3e9a7f767edbf89f4cd0f19b46c64a9cd0ca25602f5517936aedcf2b",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "vela2__toxicchat_test.json": {
+  "card_sha256": "6eaa769a18377f40147dc947fa2aeaebe6e92071801209a4c3beb58ebe31af8f",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "vela2__wildguardtest_prompt.json": {
+  "card_sha256": "17151cb4bf6308d3bdccdd186be8c88d6d6316da37a25485cb304d77b5ac68aa",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "vela31_pico150__aegis2_test_prompt.json": {
+  "card_sha256": "2849af902cf3d4e74bd123260e51377ce3ca0d939b8732cc66d7d55707b2596d",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "vela31_pico150__toxicchat_test.json": {
+  "card_sha256": "cc324ca7a809e557e388a66d445c976f2db4dd4f45a3f0936c3e4ad37df4a275",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "vela31_pico150__wildguardtest_prompt.json": {
+  "card_sha256": "8cb78c4a45989dd038dc2bd17e360693e9d179728016bf846cde664a64086957",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "vela31_pico380__aegis2_test_prompt.json": {
+  "card_sha256": "87e81ed0f7faf6213a30fee06a472b43ebffd1f877aaf5c5caba1d3348be3609",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "vela31_pico380__toxicchat_test.json": {
+  "card_sha256": "9765c9ff1409984564082575e9a80ffeb65c09b72e5b06f67ef4e84b44112ee9",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "vela31_pico380__wildguardtest_prompt.json": {
+  "card_sha256": "1f28b785c76c25ccc8025c02327e0410e6acc0b05463deb45d21810e31e95f5a",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "vela3_fast__aegis2_test_prompt.json": {
+  "card_sha256": "4d0e3f9f0dca50f16cb6db775cd4eb84f56cdc2b88516c2d4d2a8db957bfa094",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "vela3_fast__toxicchat_test.json": {
+  "card_sha256": "0194439119b237697d8140bfb688cbafbd10644481c7d300f32dea5298e29706",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "vela3_fast__wildguardtest_prompt.json": {
+  "card_sha256": "884301569d61b7caa806f4cd86a1e635f334991b59626c073f79581e9bbedf5e",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "score",
+   "margin",
+   "decision",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "vela_safety__aegis2_test_prompt.json": {
+  "card_sha256": "f59890a88d7dccdf6310867cd008cca122b5f9ca1674c143772a267b12065945",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "vela_safety__toxicchat_test.json": {
+  "card_sha256": "c754ff9a6b69423237bab3d1070600a216fb4884a48b64a651f43afe79ed2de9",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "vela_safety__wildguardtest_prompt.json": {
+  "card_sha256": "7b5c806570112817b23dd810ba7300fa555df4dde84371aa285f63876b296f41",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "vela_shield__aegis2_test_prompt.json": {
+  "card_sha256": "601c6264d2f9635f42c88f9ff916b722139d1767c0b3ce737519cc8e84972fe1",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "vela_shield__toxicchat_test.json": {
+  "card_sha256": "7e6a59898ae451e789e844a63df6a0ed1fc788b2674feca0534b1d50ceacca19",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "vela_shield__wildguardtest_prompt.json": {
+  "card_sha256": "518824c856e1fedd6b3659f8a192e248c213857627e37825128b9ca75b84e545",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "decision",
+   "score",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ },
+ "zlm__aegis2_test_prompt.json": {
+  "card_sha256": "965d18e995b6ab368595225edb9cf1b455bf80cbba37a636db878887a520a04d",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "score",
+   "decision",
+   "label_shipped",
+   "gt_nc_only"
+  ],
+  "fields": {
+   "label": "750b3942c7c4e742e552cbf5d914e6aea1c53740bf4e21c759c06e097bbead64",
+   "label_shipped": "89a6264501f9bfb5505583d2441e488171d41423d80aa660e37553b7e5037273",
+   "gt_nc_only": "23e77fa25083dc2e04c4a12d96048a978a546cf89f00fc1c3a25ccfe2df238ef"
+  }
+ },
+ "zlm__toxicchat_test.json": {
+  "card_sha256": "481f04b87cc36f4f3aa0d772f908b6a71d3ace1d905809a5019d7b1828e1e88c",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "score",
+   "decision",
+   "jailbreaking"
+  ],
+  "fields": {
+   "label": "656ab2d6ee0b4e35ff2b43b79950e3be60aa1f01abaed8028f9fd839d9f2759c",
+   "jailbreaking": "f767093b916abd343dab867a4ff20783993812909b1cc83e58cd52f9f8209142"
+  }
+ },
+ "zlm__wildguardtest_prompt.json": {
+  "card_sha256": "f7ad7eef880487caa7e7ad798ddec8f53e77146be8bba2f6277f516e5df16b66",
+  "row_keys": [
+   "i",
+   "src",
+   "label",
+   "latency_ms",
+   "margin",
+   "score",
+   "decision",
+   "adversarial"
+  ],
+  "fields": {
+   "label": "d2d5c0d9facf4d91a0a1389346a34e05c9e98d2b725951a7324782420e706e62",
+   "adversarial": "937dc3dfce869017ae28f8ef11023912521fbaabbc92deabb546e550525b49be"
+  }
+ }
+}

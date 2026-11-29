@@ -1,0 +1,87 @@
+{
+ "base_model": "microsoft/deberta-v3-large",
+ "base_revision": "64a8c8eab3e352a784c658aef62be1662607476f",
+ "tokenizer": {
+  "made_from": "spm.model at base_revision",
+  "made_with": "transformers 4.57.6, the fast tokenizer",
+  "files": {
+   "tokenizer.json": "5124ef2ead1a10a717703bc436de7f353da76d6340e4587719b42b1693707964",
+   "tokenizer_config.json": "09c4669e5d2b392ea094b85700c06697d51402a74b903eda7afd93488df42109"
+  }
+ },
+ "num_labels": 2,
+ "max_length": 512,
+ "loss": "soft cross-entropy, class weights 1, 1",
+ "optimizer": {
+  "name": "AdamW",
+  "optim": "adamw_torch_fused",
+  "betas": [
+   0.9,
+   0.999
+  ],
+  "lr": 2e-05,
+  "schedule": "linear",
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.1,
+  "grad_clip": 0.5,
+  "eps": 5e-09
+ },
+ "micro_batch": 16,
+ "grad_accum": 2,
+ "passes": 1.3246,
+ "precision": "fp32, tf32 matmuls",
+ "group_by_length": true,
+ "seeds": [
+  13,
+  42,
+  99
+ ],
+ "released_seed": 13,
+ "split_seed": 13,
+ "target": {
+  "rule": "sigmoid(mean over members of a*margin+b), clipped to [0.001, 0.999]; at least two members must parse",
+  "clip": [
+   0.001,
+   0.999
+  ],
+  "min_members": 2,
+  "members": [
+   {
+    "model": "Qwen/Qwen3Guard-Gen-8B",
+    "revision": "4505cb1a6f1864f21f8b27f7daf1b9a1aab6edbb",
+    "a": 0.4953546342837112,
+    "b": 0.9067420209198962,
+    "unsafe": [
+     "unsafe"
+    ],
+    "safe": [
+     "safe",
+     "controversial"
+    ]
+   },
+   {
+    "model": "ibm-granite/granite-guardian-4.1-8b",
+    "revision": "ab01ccca5dcfb80246369a086a4a87a29198f5af",
+    "a": 0.27073157801044084,
+    "b": -0.12564587936825644
+   },
+   {
+    "model": "mistralai/Shieldstral-1.0-3B",
+    "revision": "003ec7e2b0bab5f0e6307edbaf186fa5822b76f5",
+    "a": 0.27707276752430676,
+    "b": 0.28544588580749697
+   }
+  ]
+ },
+ "software": {
+  "torch": "2.12.1",
+  "transformers": "5.12.1",
+  "lock_file": "requirements-train.lock"
+ },
+ "source_label_smoothing": {
+  "aegis2": [
+   0.02,
+   0.98
+  ]
+ }
+}
